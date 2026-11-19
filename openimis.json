@@ -179,6 +179,10 @@
         {
             "name": "household_validation",
             "pip": "git+https://github.com/nlgfc2024/openimis-be-household_validation_py.git@sprint/2026-07#egg=openimis-be-household_validation"
+        },
+        {
+            "name": "mapping",
+            "pip": "-e ../openimis-be-mapping_py"
         }
     ]
 }
