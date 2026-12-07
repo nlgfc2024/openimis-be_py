@@ -157,6 +157,10 @@
             "pip": "git+https://github.com/nlgfc2024/openimis-be-calcrule_timesheet_py.git@mw/develop#egg=openimis-be-calcrule_timesheet"
         },
         {
+            "name": "grant_management",
+            "pip": "git+https://github.com/nlgfc2024/openimis-be-grant_management_py.git@mw/develop#egg=openimis-be-grant_management"
+        },
+        {
             "name": "calcrule_attendance_grant",
             "pip": "git+https://github.com/nlgfc2024/openimis-be-calcrule_attendance_grant_py.git@mw/develop#egg=openimis-be-calcrule_attendance_grant"
         },
